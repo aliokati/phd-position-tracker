@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:42:08+00:00",
+  "updated_at": "2026-12-17T11:59:21+00:00",
   "positions": [
     {
       "institution": "Nantes Université",
@@ -204,6 +204,18 @@
       "source_url": "https://www.findaphd.com/phds/new-york/?M00lSSP0",
       "source": "Bing RSS – biomedical PhDs open to international applicants",
       "discovered_at": "2026-11-22"
+    },
+    {
+      "institution": "Unknown – verify",
+      "project": "What is a PhD and why do one? - King's College London",
+      "country": "International",
+      "funding": "Funding to verify",
+      "status": "Discovered – verify",
+      "deadline": null,
+      "fit": "To assess",
+      "source_url": "https://www.kcl.ac.uk/study/postgraduate-research/how-to-apply/what-is-a-phd",
+      "source": "Bing RSS – biomedical PhDs open to international applicants",
+      "discovered_at": "2026-12-17"
     }
   ]
 }
