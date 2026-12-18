@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:56:13+00:00",
+  "updated_at": "2026-12-18T08:59:00+00:00",
   "positions": [
     {
       "institution": "Nantes Université",
@@ -216,6 +216,18 @@
       "source_url": "https://www.kcl.ac.uk/study/postgraduate-research/how-to-apply/what-is-a-phd",
       "source": "Bing RSS – biomedical PhDs open to international applicants",
       "discovered_at": "2026-12-17"
+    },
+    {
+      "institution": "Imperial",
+      "project": "PhD | Study | Imperial College London",
+      "country": "International",
+      "funding": "Funding to verify",
+      "status": "Discovered – verify",
+      "deadline": null,
+      "fit": "To assess",
+      "source_url": "https://www.imperial.ac.uk/study/apply/postgraduate-doctoral/application-process/choose-course/phd/",
+      "source": "Bing RSS – biomedical PhDs open to international applicants",
+      "discovered_at": "2026-12-18"
     }
   ]
 }
