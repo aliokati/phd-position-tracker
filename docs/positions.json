@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:17:05+00:00",
+  "updated_at": "2026-12-30T23:33:00+00:00",
   "positions": [
     {
       "institution": "Nantes Université",
@@ -228,6 +228,18 @@
       "source_url": "https://www.imperial.ac.uk/study/apply/postgraduate-doctoral/application-process/choose-course/phd/",
       "source": "Bing RSS – biomedical PhDs open to international applicants",
       "discovered_at": "2026-12-18"
+    },
+    {
+      "institution": "Unknown – verify",
+      "project": "PhD | Research Degrees | Open University",
+      "country": "International",
+      "funding": "Funding to verify",
+      "status": "Discovered – verify",
+      "deadline": null,
+      "fit": "To assess",
+      "source_url": "https://www.open.ac.uk/postgraduate/research-degrees/degrees-we-offer/doctor-of-philosophy-phd/",
+      "source": "Bing RSS – biomedical PhDs open to international applicants",
+      "discovered_at": "2026-12-30"
     }
   ]
 }
